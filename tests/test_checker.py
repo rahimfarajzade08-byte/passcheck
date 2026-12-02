@@ -1,6 +1,11 @@
 import pytest
 
-from passcheck.checker import check_strength, generate_token, get_min_length, hash_password
+from passcheck.checker import (
+    check_strength,
+    generate_token,
+    get_min_length,
+    hash_password,
+)
 
 
 def test_check_strength_strong() -> None:

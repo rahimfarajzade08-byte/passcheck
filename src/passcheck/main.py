@@ -4,6 +4,7 @@ import sys
 
 from passcheck.checker import check_strength, generate_token, hash_password
 
+logger = logging.getLogger(__name__)
 
 def main() -> int:
 
@@ -36,7 +37,7 @@ def main() -> int:
         elif args.command == "token":
             print(generate_token(args.length))
     except ValueError as err:
-        logging.error("%s", err)
+        logger.error("%s", err)
         return 1
 
     return 0
